@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: saferoast
+    runtime: node
+    plan: free
+    buildCommand: "echo 'Zero build step needed'"
+    startCommand: "node server.mjs"
+    healthCheckPath: /api/health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash

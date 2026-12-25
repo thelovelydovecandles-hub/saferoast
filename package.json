@@ -1,0 +1,13 @@
+{
+  "name": "saferoast",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SafeRoast — Gamified AI Safety Inspector PWA (zero runtime dependencies)",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
